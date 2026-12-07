@@ -1,0 +1,13 @@
+# Dependencies and build output
+node_modules/
+build/
+.docusaurus/
+pnpm-lock.yaml
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and IDE files
+.DS_Store
+.idea/
